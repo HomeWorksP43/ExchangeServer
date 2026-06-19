@@ -1,0 +1,14 @@
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/bin/Debug/net10.0/ExchangeServer
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/bin/Debug/net10.0/ExchangeServer.deps.json
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/bin/Debug/net10.0/ExchangeServer.runtimeconfig.json
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/bin/Debug/net10.0/ExchangeServer.dll
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/bin/Debug/net10.0/ExchangeServer.pdb
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/obj/Debug/net10.0/ExchangeServer.GeneratedMSBuildEditorConfig.editorconfig
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/obj/Debug/net10.0/ExchangeServer.AssemblyInfoInputs.cache
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/obj/Debug/net10.0/ExchangeServer.AssemblyInfo.cs
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/obj/Debug/net10.0/ExchangeServer.csproj.CoreCompileInputs.cache
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/obj/Debug/net10.0/ExchangeServer.dll
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/obj/Debug/net10.0/refint/ExchangeServer.dll
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/obj/Debug/net10.0/ExchangeServer.pdb
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/obj/Debug/net10.0/ExchangeServer.genruntimeconfig.cache
+/home/anton/RiderProjects/ExchangeServer/ExchangeServer/obj/Debug/net10.0/ref/ExchangeServer.dll
